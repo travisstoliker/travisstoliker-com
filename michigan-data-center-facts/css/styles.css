@@ -155,7 +155,7 @@ a:hover {
 }
 
 .hero {
-  padding: 2.75rem 0 1.5rem;
+  padding: 2.75rem 0 1.15rem;
 }
 
 .hero-grid {
@@ -233,6 +233,28 @@ h1 {
   margin: 1rem 0 0;
   color: var(--muted);
   font-size: 0.95rem;
+}
+
+.disclaimer {
+  padding: 0.15rem 0 0.45rem;
+}
+
+.disclaimer p {
+  margin: 0;
+  background: var(--copper-bg);
+  border: 1px solid #efd2c2;
+  border-left: 4px solid var(--copper);
+  padding: 1.05rem 1.2rem 1.1rem;
+  box-shadow: var(--shadow);
+  color: var(--ink);
+  font-size: 1.06rem;
+  line-height: 1.6;
+}
+
+.disclaimer strong {
+  font-family: var(--serif);
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 .sheet {
