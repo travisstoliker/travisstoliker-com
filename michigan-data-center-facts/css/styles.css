@@ -287,6 +287,14 @@ h1 {
   letter-spacing: -0.01em;
 }
 
+.featured-montage {
+  padding: 1.15rem 0 0.15rem;
+}
+
+.featured-montage .promo {
+  margin: 0;
+}
+
 .sheet {
   grid-area: sheet;
   background: var(--card);
