@@ -1113,7 +1113,29 @@ blockquote footer {
   }
 
   .nav {
+    flex-wrap: nowrap;
     justify-content: flex-start;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    gap: 0.45rem;
+    padding-bottom: 0.45rem;
+    scrollbar-width: none;
+  }
+
+  .nav a {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 0.45rem 0.8rem;
+    font-size: 0.92rem;
+  }
+
+  .section,
+  .faq-group,
+  .qa,
+  #faq {
+    scroll-margin-top: 7.5rem;
   }
 
   .example-grid {
@@ -1176,5 +1198,197 @@ blockquote footer {
 
   .url {
     display: block;
+  }
+}
+
+.stand-wrap {
+  padding: 0.35rem 0 0.2rem;
+}
+
+.stand {
+  background: var(--pine);
+  color: #f4f0e7;
+  border-radius: 12px;
+  padding: 1.05rem 1.2rem 1.15rem;
+  box-shadow: var(--shadow);
+}
+
+.stand .kicker {
+  color: #cfe3d6;
+  margin-bottom: 0.35rem;
+}
+
+.stand p:last-child {
+  margin: 0;
+  color: #f4f0e7;
+  font-family: var(--serif);
+  font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+  line-height: 1.35;
+  max-width: 28em;
+}
+
+.watch {
+  padding: 0.4rem 0 0.3rem;
+}
+
+.watch h2 {
+  margin-bottom: 0.85rem;
+}
+
+.watch-stack {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.watch-stack .promo {
+  grid-area: auto;
+  margin: 0;
+}
+
+.fact-list,
+.protect-list,
+.asks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.fact-list strong,
+.protect-list strong {
+  color: var(--pine);
+}
+
+.myth-list {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.myth-card h3 {
+  font-size: clamp(1.35rem, 2.5vw, 1.7rem);
+  margin-bottom: 0.65rem;
+}
+
+.myth-card p {
+  margin: 0.7rem 0 0;
+}
+
+.myth-card .takeaway {
+  background: var(--pine-2);
+  border-radius: 8px;
+  padding: 0.75rem 0.85rem;
+}
+
+.draft-note {
+  margin: 0 0 1rem;
+  padding: 0.85rem 1rem;
+  background: var(--copper-bg);
+  border: 1px solid #efd2c2;
+  border-left: 4px solid var(--copper);
+}
+
+.asks {
+  counter-reset: ask;
+}
+
+.asks li {
+  position: relative;
+  padding-left: 3.1rem;
+}
+
+.asks li::before {
+  content: counter(ask);
+  counter-increment: ask;
+  position: absolute;
+  left: 0.95rem;
+  top: 1rem;
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  line-height: 1;
+  color: var(--pine);
+}
+
+.drawer {
+  margin-top: 0.35rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.drawer summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 56px;
+  padding: 0.95rem 1.05rem;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.drawer summary::-webkit-details-marker {
+  display: none;
+}
+
+.drawer summary::after {
+  content: "";
+  width: 0.55rem;
+  height: 0.55rem;
+  border-right: 2px solid var(--pine);
+  border-bottom: 2px solid var(--pine);
+  transform: rotate(45deg);
+  flex: 0 0 auto;
+  margin-right: 0.2rem;
+}
+
+.drawer[open] summary::after {
+  transform: rotate(225deg) translateY(-2px);
+}
+
+.drawer-body {
+  padding: 0.9rem 1.05rem 1.15rem;
+  border-top: 1px solid var(--line);
+}
+
+.more-drawer {
+  margin-top: 0.9rem;
+}
+
+.foot-stance {
+  color: var(--ink);
+  font-size: 1.08rem;
+  font-weight: 700;
+  max-width: 38rem;
+  line-height: 1.45;
+}
+
+@media (min-width: 800px) {
+  .fact-list,
+  .protect-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .myth-card,
+  .fact-list li,
+  .protect-list li,
+  .asks li {
+    padding: 0.9rem 0.9rem 0.85rem;
+  }
+
+  .asks li {
+    padding-left: 2.7rem;
+  }
+
+  .asks li::before {
+    left: 0.75rem;
+  }
+
+  .stand p:last-child {
+    font-size: 1.2rem;
   }
 }
