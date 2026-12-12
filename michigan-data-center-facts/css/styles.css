@@ -155,7 +155,7 @@ a:hover {
 }
 
 .hero {
-  padding: 2.75rem 0 1.15rem;
+  padding: 1.45rem 0 1.15rem;
 }
 
 .hero-grid {
@@ -236,16 +236,33 @@ h1 {
 }
 
 .disclaimer {
-  padding: 0.15rem 0 0.45rem;
+  padding: 1.2rem 0 0;
+}
+
+.disclaimer-card {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  background: var(--copper-bg);
+  border: 1px solid #efd2c2;
+  border-left: 4px solid var(--copper);
+  padding: 0.85rem 1.15rem 0.85rem 0.85rem;
+  box-shadow: var(--shadow);
+}
+
+.disclaimer-photo {
+  width: 168px;
+  height: 168px;
+  flex: 0 0 168px;
+  object-fit: cover;
+  object-position: center center;
+  border-radius: 12px;
+  display: block;
 }
 
 .disclaimer p {
   margin: 0;
-  background: var(--copper-bg);
-  border: 1px solid #efd2c2;
-  border-left: 4px solid var(--copper);
-  padding: 1.05rem 1.2rem 1.1rem;
-  box-shadow: var(--shadow);
+  min-width: 0;
   color: var(--ink);
   font-size: 1.06rem;
   line-height: 1.6;
@@ -956,6 +973,16 @@ blockquote footer {
   .wrap,
   .mast-inner {
     width: min(var(--wrap), calc(100% - 1.5rem));
+  }
+
+  .disclaimer-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+
+  .disclaimer-photo {
+    align-self: flex-start;
   }
 
   .mast-inner {
