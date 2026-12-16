@@ -8,7 +8,11 @@ Traditional news answers what is the worst thing that happened in the world toda
 
 Static HTML and CSS, in the same kind of folder as `/michigan-data-center-facts/`. The folder name is the URL. `index.html` is the page. There is no app, no build, and no Wix project.
 
-The page is a broadsheet front page: a masthead, a dateline, a motto, one lead story, shorter items in columns, and horizontal rules. On a narrow screen the columns stack into one readable column.
+The page is a broadsheet front page: a masthead, a dateline, a motto, one lead story, shorter items, and horizontal rules. On a narrow screen the items stack into one readable column.
+
+Each story is a short headline and a dek of one or two sentences, then the source link. Readers should get the story from those lines. Do not hang paragraphs of detail under the headline.
+
+The site index for language models is `llms.txt` at the repository root. It links this page, the homepage, the data center facts page, Times Table Road Trip, Direct Instruction Reading, and the sitemap for the press archive. When you add a public path, add a line there. Do not describe a page beyond what that page says.
 
 It does not change the homepage or any other page. It does not change the GitHub Pages domain settings or stoliker.co.
 
@@ -26,7 +30,7 @@ There is nothing to compile. Deploy happens the same way the rest of this reposi
 
 ## How to update stories
 
-1. Edit `index.html`. Keep one lead and a handful of shorter items.
+1. Edit `index.html`. Keep one lead and a handful of shorter items. Write a short headline and a dek that gives the story in one breath. Keep the source link.
 2. Set the dateline to the new edition date, and bump `Vol.` and `No.` when you publish another issue.
 3. Every real story needs a link to a source you have opened. Quote only words that appear in that source. Do not invent facts, quotes, numbers, or sources.
 4. If you cannot open a source, do not publish the item as news. Mark it on the page with `<p class="placeholder-flag">Placeholder</p>` and use copy that says it is a placeholder. The class is already in `css/styles.css`.
