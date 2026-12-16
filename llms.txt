@@ -1,0 +1,15 @@
+# Travis Stoliker
+
+> Personal public record for Travis Stoliker, a Michigan entrepreneur and community leader. The site holds a press archive and a few standalone pages.
+
+## Pages
+
+- [Home](https://www.travisstoliker.com/): Press archive and public record for Travis Stoliker, CEO of Scribe Media, Haslett Board of Education trustee, and co-founder of Saddleback BBQ.
+- [What Is the Best Thing That Happened on Earth Last Week](https://travisstoliker.com/best-thing-last-week/): A weekly front page. Traditional news answers what is the worst thing that happened in the world today. This paper answers what is the best thing.
+- [Michigan Data Center Facts](https://travisstoliker.com/michigan-data-center-facts/): Plain answers for neighbors near the proposed data center by Dimondale and Delhi Township, on taxes, electric bills, water, noise, jobs, and what is in writing.
+- [Times Table Road Trip](https://travisstoliker.com/timestables/): A free, hands-free times-tables game for iPhone, iPad, Android, and the web. It asks math facts out loud and listens for answers.
+- [Direct Instruction Reading](https://travisstoliker.com/reading/): Free, scripted phonics lessons a parent and child do together. Say it slow, then say it fast.
+
+## Archive
+
+- [Sitemap](https://travisstoliker.com/sitemap.xml): The list of press archive articles and the other public pages on this site.
