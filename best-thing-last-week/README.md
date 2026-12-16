@@ -40,19 +40,35 @@ The Cloudflare Web Analytics snippet at the bottom of `index.html` is the same v
 
 ## This edition
 
-Edition date: Wednesday, December 16, 2026. Coverage window: December 7 to December 15, 2026. No item on the page is a placeholder.
+Edition date: Wednesday, December 16, 2026. Coverage window: December 10 to December 16, 2026. No item on the page is a placeholder.
+
+The first set of stories was replaced after review. This edition keeps items that happened in the market: a product people can ride or buy, a medicine patients can get, or a factory that has started shipping. It leaves out early studies, conference results, and work done by a government agency.
 
 Real items and the sources that were opened:
 
 | Item | What happened, as reported | Source opened |
 | --- | --- | --- |
-| Lead. A man lost since Thanksgiving is found alive west of Black Canyon City. | Rescue on the night of December 11, 2026, about 10 miles west of Black Canyon City, Arizona. | https://www.12news.com/article/life/heartwarming/man-lost-since-thanksgiving-in-remote-arizona-backcountry-rescued-by-good-samaritans/75-88fdb72d-7e0e-40c3-a753-e960c00a9f8e and https://www.fox10phoenix.com/news/missing-phoenix-man-rescued-after-surviving-remote-arizona-backcountry-since-thanksgiving |
-| A ridge above Hanalei Bay is now in a land trust. | Gift of about 122 acres in Hanalei, Kauaʻi, announced in December 2026. | https://kauainownews.com/2026/12/10/hawaii-land-trust-receives-landmark-gift-of-122-acres-in-hanalei/ and https://www.hilt.org/hanalei-iki |
-| After the fires, monitors hear 97 bird species. | IFAW release, December 15, 2026, Two Thumbs Wildlife Sanctuary. | https://www.ifaw.org/press-releases/bird-shazam-nature-bounce-back-black-summer |
-| A long count finds more native fish, and a warning. | Queen Mary University of London, December 7, 2026, on Environment Agency surveys from 2000 to 2023. Salmon and eels declined. | https://www.qmul.ac.uk/news/latest-news/2026/science-and-engineering/se/fish-diversity-in-english-rivers-has-improved-survey-suggests.html |
-| Researchers find about half of the mussels they set free. | University at Buffalo, December 10, 2026. The summer 2026 check found about 200 of about 400 mussels released in fall 2025. | https://www.buffalo.edu/ubnow/stories/2026/12/Niagara-River-mussels.html |
+| Lead. Tesla opens Cybercab rides to the public in Miami. | Public rides began December 10, 2026. Miami is the third U.S. city. Miami New Times reported a $5 launch fare. Miami-Dade said most local autonomous vehicles are in a test or pilot. | https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/ and https://www.miaminewtimes.com/news/tesla-launches-cybercabs-in-miami-with-5-rides-40603573/ |
+| Lilly's once-daily diabetes pill is approved and on sale. | FDA approval of Foundayo (orforglipron) for type 2 diabetes on December 11, 2026, after five trials. Lilly says it is available through LillyDirect, retail pharmacies, and telehealth. | https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus and https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill and https://www.lilly.com/hcp/medical-information/answers/is-foundayo-orforglipron-approved-and-is-it-available-309937 |
+| Apple starts shipping Mac minis assembled in Houston. | Shipping from the Houston plant began December 15, 2026. Apple said U.S. customers get them next week, and did not say what share of production is in the U.S. | https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html |
+| Janssen's Tecvayli is approved for more patients. | FDA approval on December 10, 2026, based on the randomized MajesTEC-9 trial. The drug was first approved in 2022 and is sold only through a restricted program. The label has a boxed warning. | https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma |
+| Apple puts a new set of home devices on sale. | Selected Home Collection accessories went on sale December 16, 2026, with U.S. prices published by Apple. | https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/ |
 
 Placeholders: none.
+
+### Considered and left off
+
+- The first edition's five stories. The rescue was a sheriff operation. The land gift, bird recordings, fish survey, and mussel check were not products or treatments in customers' hands. The fish study was supported by a government department.
+- Starship Flight 16. SpaceX set a target of December 20, 2026. The flight had not launched.
+- Falcon 9 national-security flights in the same week. The payloads were for a government agency.
+- Tesla's holiday software update and FSD v15. Reports described an early rollout, and the performance figures were the company's claims.
+- Khondaya for severe Sjogren's disease. The FDA approved it on December 15, 2026 after Phase 3 trials. A pharmacy date and a price were not in the approval notices that were opened, so it is not clear patients can get it yet.
+- Velexbru for a rare brain cancer. Accelerated approval on December 3, 2026, before this window, from a single-arm study of 47 patients.
+- A Neuralink pivotal trial clearance. That starts a study. It is not a treatment already on the market.
+- POPWTR sparkling water. The company said the website opened December 16 and retail was planned for January 2027.
+- The Ren health app. A new app, not a proven medical result.
+- Private Cybercab deliveries to buyers. Some invited customers saw paperwork. A completed handover was not confirmed.
+- Amazon's Echo Show 16. Amazon said shipping started December 16, 2026. It was left off because this edition already had the Houston shipment and the Home Collection on sale. The page is at https://www.aboutamazon.com/news/devices/echo-show-16-setup-features.
 
 ## Decisions
 
@@ -61,6 +77,6 @@ Placeholders: none.
 - The homepage is left alone, so existing pages do not change. `sitemap.xml` gains one URL for this path, the same way the data center page is listed.
 - The motto keeps both halves of the brief: traditional news answers what is the worst thing that happened in the world today, and this paper answers what is the best thing.
 - The lead is this edition's front-page choice. It is not a claim that every event on Earth was ranked.
-- Story dates are the dates on the sources that were opened. The fish study describes 2000 to 2023 and was reported on December 7. The mussel check happened in summer 2026 and was reported on December 10. The rescue itself was December 11.
+- Story dates are the dates on the sources that were opened. The December 16, 2026 revision replaced the first five stories. Items now have to be things that reached customers or patients: a ride people can book, a product on sale, a medicine already available, or a factory that has started shipping. Early trials, lab results, conference presentations, and government programs stay off the page. The copy reports what the sources say and does not add a pitch.
 - A separate build was started and cancelled before this one. The other remote branches and the closed pull requests are about the data center page and older site work. None of them contain this paper, and none were used as a base. This edition starts from `main`.
 - Signups stay unwired until someone chooses a sender and a place to store addresses. Do not connect a paid email service in this folder without saying so here.
