@@ -234,6 +234,7 @@ a:hover {
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: 0;
+  row-gap: 0.4rem;
 }
 
 .brief {
@@ -250,8 +251,26 @@ a:hover {
   padding-right: 0;
 }
 
-.brief:nth-child(n + 3) {
-  margin-top: 0.4rem;
+/* A wide first brief spans the row. Later items then swap columns. */
+@media (min-width: 701px) {
+  .briefs:has(> .brief.wide:first-child) > .brief.wide {
+    grid-column: 1 / -1;
+    border-right: 0;
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  .briefs:has(> .brief.wide:first-child) > .brief:nth-child(even) {
+    border-right: 1px solid var(--rule);
+    padding-left: 0;
+    padding-right: 1.1rem;
+  }
+
+  .briefs:has(> .brief.wide:first-child) > .brief:nth-child(odd):not(.wide) {
+    border-right: 0;
+    padding-left: 1.1rem;
+    padding-right: 0;
+  }
 }
 
 .brief h3 {
@@ -394,6 +413,7 @@ a:hover {
 
   .briefs {
     grid-template-columns: 1fr;
+    row-gap: 0.35rem;
   }
 
   .brief,
@@ -402,10 +422,6 @@ a:hover {
     border-right: 0;
     padding-left: 0;
     padding-right: 0;
-  }
-
-  .brief:nth-child(n + 2) {
-    margin-top: 0.35rem;
   }
 
   .mail {
